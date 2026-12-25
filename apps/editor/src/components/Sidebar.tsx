@@ -63,7 +63,7 @@ function FacilityPanel({ fac }: { fac: Facility }) {
     <div style={sec}>
       <Field label="類型 Type">
         <select style={inp} value={fac.type} onChange={(e) => p({ type: e.target.value as Facility['type'] })}>
-          {(['ENTRANCE','EXIT','RESTROOM','HQ','TICKET','STAGE','OTHER'] as Facility['type'][]).map(t => (
+          {(['ENTRANCE','EXIT','RESTROOM','STAIRS','ELEVATOR','HQ','TICKET','STAGE','OTHER'] as Facility['type'][]).map(t => (
             <option key={t} value={t}>{t}</option>
           ))}
         </select>
@@ -414,7 +414,7 @@ export const Sidebar: React.FC = () => {
 
         {addMode === 'facility' && (
           <div style={{ ...sec, padding: '0.75rem', backgroundColor: '#f8fafc', borderRadius: '6px', border: '1px solid #e2e8f0' }}>
-            <Field label="類型"><select style={inp} value={fac.type} onChange={e => setFac({ ...fac, type: e.target.value as any })}>{(['ENTRANCE','EXIT','RESTROOM','HQ','TICKET','STAGE','OTHER'] as Facility['type'][]).map(t => <option key={t} value={t}>{t}</option>)}</select></Field>
+            <Field label="類型"><select style={inp} value={fac.type} onChange={e => setFac({ ...fac, type: e.target.value as any })}>{(['ENTRANCE','EXIT','RESTROOM','STAIRS','ELEVATOR','HQ','TICKET','STAGE','OTHER'] as Facility['type'][]).map(t => <option key={t} value={t}>{t}</option>)}</select></Field>
             <Field label="標籤"><input style={inp} value={fac.label} onChange={e => setFac({ ...fac, label: e.target.value })} /></Field>
             <div style={row2}>
               <Field label="X"><input style={inp} type="number" value={fac.x} onChange={e => setFac({ ...fac, x: e.target.value })} /></Field>
