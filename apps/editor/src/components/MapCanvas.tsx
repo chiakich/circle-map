@@ -299,6 +299,16 @@ export const MapCanvas: React.FC = () => {
             )
           )}
 
+          {/* Inner walls */}
+          {(venue?.walls || []).map((points, i) => (
+            <Line key={i} points={points.flatMap(p => [p.x, p.y])} fill="#95a5a6" closed />
+          ))}
+
+          {/* Doors, drawn over the outer wall */}
+          {(venue?.doors || []).map(({ id, from, to }) => (
+            <Line key={id} points={[from.x, from.y, to.x, to.y]} stroke="#ffffff" strokeWidth={10} />
+          ))}
+
           {/* Obstacles */}
           {(venue?.obstacles ?? []).map((obs: Obstacle) => (
             <Group
@@ -332,7 +342,7 @@ export const MapCanvas: React.FC = () => {
               <Rect
                 width={fac.size.width}
                 height={fac.size.height}
-                fill="#ecf0f1"
+                fill={fac.closed ? '#bdc3c7' : '#ecf0f1'}
                 stroke={selectedElementId === fac.id ? '#f59e0b' : '#bdc3c7'}
                 strokeWidth={selectedElementId === fac.id ? 3 : 1}
               />
@@ -377,8 +387,8 @@ export const MapCanvas: React.FC = () => {
                   strokeWidth={selectedElementId === zone.id ? 3 : 2}
                 />
                 <Text
-                  x={minX} y={minY}
-                  width={maxX - minX} height={maxY - minY}
+                  x={zone.labelBox?.position.x ?? minX} y={zone.labelBox?.position.y ?? minY}
+                  width={zone.labelBox?.size.width ?? maxX - minX} height={zone.labelBox?.size.height ?? maxY - minY}
                   text={zone.label}
                   align={zone.textAlign.toLowerCase()}
                   verticalAlign={zone.verticalAlign.toLowerCase()}
@@ -418,7 +428,14 @@ export const MapCanvas: React.FC = () => {
                   />
                 )}
                 {booths.map((booth) => (
-                  <Group key={booth.id} x={booth.x} y={booth.y}>
+                  <Group
+                    key={booth.id}
+                    x={booth.x + booth.width / 2}
+                    y={booth.y + booth.height / 2}
+                    offsetX={booth.width / 2}
+                    offsetY={booth.height / 2}
+                    rotation={booth.angle ?? 0}
+                  >
                     <Rect
                       width={booth.width}
                       height={booth.height}

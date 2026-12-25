@@ -1,0 +1,2312 @@
+{
+  "venue": {
+    "id": "ff47-expo-dome",
+    "name": "FF47 花博公園爭艷館",
+    "size": {
+      "width": 10950,
+      "height": 7400
+    },
+    "outlinePoints": [
+      {
+        "x": 3250,
+        "y": 500
+      },
+      {
+        "x": 10750,
+        "y": 500
+      },
+      {
+        "x": 10750,
+        "y": 6570
+      },
+      {
+        "x": 200,
+        "y": 6570
+      },
+      {
+        "x": 200,
+        "y": 1750
+      },
+      {
+        "x": 3250,
+        "y": 1750
+      }
+    ],
+    "walls": [
+      [
+        {
+          "x": 495,
+          "y": 6270
+        },
+        {
+          "x": 505,
+          "y": 6270
+        },
+        {
+          "x": 505,
+          "y": 6570
+        },
+        {
+          "x": 495,
+          "y": 6570
+        }
+      ]
+    ],
+    "doors": [
+      {
+        "id": "d3350-500",
+        "from": {
+          "x": 3350,
+          "y": 500
+        },
+        "to": {
+          "x": 4050,
+          "y": 500
+        }
+      },
+      {
+        "id": "d5850-500",
+        "from": {
+          "x": 5850,
+          "y": 500
+        },
+        "to": {
+          "x": 6530,
+          "y": 500
+        }
+      },
+      {
+        "id": "d8350-500",
+        "from": {
+          "x": 8350,
+          "y": 500
+        },
+        "to": {
+          "x": 9050,
+          "y": 500
+        }
+      },
+      {
+        "id": "d750-6570",
+        "from": {
+          "x": 750,
+          "y": 6570
+        },
+        "to": {
+          "x": 1230,
+          "y": 6570
+        }
+      },
+      {
+        "id": "d2300-6570",
+        "from": {
+          "x": 2300,
+          "y": 6570
+        },
+        "to": {
+          "x": 2630,
+          "y": 6570
+        }
+      },
+      {
+        "id": "d3710-6570",
+        "from": {
+          "x": 3710,
+          "y": 6570
+        },
+        "to": {
+          "x": 4040,
+          "y": 6570
+        }
+      },
+      {
+        "id": "d4890-6570",
+        "from": {
+          "x": 4890,
+          "y": 6570
+        },
+        "to": {
+          "x": 5370,
+          "y": 6570
+        }
+      },
+      {
+        "id": "d6130-6570",
+        "from": {
+          "x": 6130,
+          "y": 6570
+        },
+        "to": {
+          "x": 6610,
+          "y": 6570
+        }
+      },
+      {
+        "id": "d7540-6570",
+        "from": {
+          "x": 7540,
+          "y": 6570
+        },
+        "to": {
+          "x": 7640,
+          "y": 6570
+        }
+      },
+      {
+        "id": "d8840-6570",
+        "from": {
+          "x": 8840,
+          "y": 6570
+        },
+        "to": {
+          "x": 8940,
+          "y": 6570
+        }
+      },
+      {
+        "id": "d9850-6570",
+        "from": {
+          "x": 9850,
+          "y": 6570
+        },
+        "to": {
+          "x": 10330,
+          "y": 6570
+        }
+      }
+    ],
+    "obstacles": [
+      {
+        "id": "p3250-500",
+        "position": {
+          "x": 3250,
+          "y": 500
+        },
+        "size": {
+          "width": 100,
+          "height": 200
+        }
+      },
+      {
+        "id": "p4400-500",
+        "position": {
+          "x": 4400,
+          "y": 500
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p5650-500",
+        "position": {
+          "x": 5650,
+          "y": 500
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p6900-500",
+        "position": {
+          "x": 6900,
+          "y": 500
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p8150-500",
+        "position": {
+          "x": 8150,
+          "y": 500
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p9420-500",
+        "position": {
+          "x": 9420,
+          "y": 500
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p10550-500",
+        "position": {
+          "x": 10550,
+          "y": 500
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p200-1750",
+        "position": {
+          "x": 200,
+          "y": 1750
+        },
+        "size": {
+          "width": 100,
+          "height": 200
+        }
+      },
+      {
+        "id": "p1640-1750",
+        "position": {
+          "x": 1640,
+          "y": 1750
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p3150-1750",
+        "position": {
+          "x": 3150,
+          "y": 1750
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p200-3670",
+        "position": {
+          "x": 200,
+          "y": 3670
+        },
+        "size": {
+          "width": 100,
+          "height": 200
+        }
+      },
+      {
+        "id": "p1640-3670",
+        "position": {
+          "x": 1640,
+          "y": 3670
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p3150-3670",
+        "position": {
+          "x": 3150,
+          "y": 3670
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p4400-3670",
+        "position": {
+          "x": 4400,
+          "y": 3670
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p5650-3670",
+        "position": {
+          "x": 5650,
+          "y": 3670
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p6900-3670",
+        "position": {
+          "x": 6900,
+          "y": 3670
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p8150-3670",
+        "position": {
+          "x": 8150,
+          "y": 3670
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p9420-3670",
+        "position": {
+          "x": 9420,
+          "y": 3670
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p10550-3670",
+        "position": {
+          "x": 10550,
+          "y": 3670
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p200-6370",
+        "position": {
+          "x": 200,
+          "y": 6370
+        },
+        "size": {
+          "width": 100,
+          "height": 200
+        }
+      },
+      {
+        "id": "p1640-6370",
+        "position": {
+          "x": 1640,
+          "y": 6370
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p3150-6370",
+        "position": {
+          "x": 3150,
+          "y": 6370
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p4400-6370",
+        "position": {
+          "x": 4400,
+          "y": 6370
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p5650-6370",
+        "position": {
+          "x": 5650,
+          "y": 6370
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p6900-6370",
+        "position": {
+          "x": 6900,
+          "y": 6370
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p8150-6370",
+        "position": {
+          "x": 8150,
+          "y": 6370
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p9420-6370",
+        "position": {
+          "x": 9420,
+          "y": 6370
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      },
+      {
+        "id": "p10550-6370",
+        "position": {
+          "x": 10550,
+          "y": 6370
+        },
+        "size": {
+          "width": 200,
+          "height": 200
+        }
+      }
+    ]
+  },
+  "facilities": [
+    {
+      "id": "hq",
+      "position": {
+        "x": 760,
+        "y": 1930
+      },
+      "size": {
+        "width": 300,
+        "height": 600
+      },
+      "label": "總部",
+      "type": "HQ"
+    },
+    {
+      "id": "stage",
+      "position": {
+        "x": 790,
+        "y": 2720
+      },
+      "size": {
+        "width": 610,
+        "height": 670
+      },
+      "label": "舞台",
+      "type": "STAGE"
+    },
+    {
+      "id": "exit",
+      "position": {
+        "x": 8200,
+        "y": 60
+      },
+      "size": {
+        "width": 1000,
+        "height": 360
+      },
+      "label": "開場後出口\n（只出不進）",
+      "type": "EXIT",
+      "direction": "UP"
+    },
+    {
+      "id": "entry1",
+      "position": {
+        "x": 400,
+        "y": 6650
+      },
+      "size": {
+        "width": 1180,
+        "height": 400
+      },
+      "label": "快速入場券入口\n貴賓券入口",
+      "type": "ENTRANCE",
+      "direction": "UP"
+    },
+    {
+      "id": "entry2",
+      "position": {
+        "x": 3400,
+        "y": 6650
+      },
+      "size": {
+        "width": 950,
+        "height": 400
+      },
+      "label": "電子福袋組\n入口2",
+      "type": "ENTRANCE",
+      "direction": "UP"
+    },
+    {
+      "id": "entry3",
+      "position": {
+        "x": 4655,
+        "y": 6650
+      },
+      "size": {
+        "width": 950,
+        "height": 400
+      },
+      "label": "電子福袋組\n入口",
+      "type": "ENTRANCE",
+      "direction": "UP"
+    },
+    {
+      "id": "entry4",
+      "position": {
+        "x": 5895,
+        "y": 6650
+      },
+      "size": {
+        "width": 950,
+        "height": 400
+      },
+      "label": "一般入口",
+      "type": "ENTRANCE",
+      "direction": "UP"
+    },
+    {
+      "id": "ticket",
+      "position": {
+        "x": 8500,
+        "y": 6620
+      },
+      "size": {
+        "width": 870,
+        "height": 580
+      },
+      "label": "售票處\n（媒體處）",
+      "type": "TICKET"
+    }
+  ],
+  "boothBlocks": [
+    {
+      "id": "A",
+      "prefix": "A",
+      "position": {
+        "x": 10600,
+        "y": 4130
+      },
+      "size": {
+        "width": 140,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 1,
+        "endNumber": 22,
+        "startCorner": "bottom_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "B",
+      "prefix": "B",
+      "position": {
+        "x": 10020,
+        "y": 4140
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "C",
+      "prefix": "C",
+      "position": {
+        "x": 9480,
+        "y": 4140
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "D",
+      "prefix": "D",
+      "position": {
+        "x": 8930,
+        "y": 4140
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "E",
+      "prefix": "E",
+      "position": {
+        "x": 8380,
+        "y": 4140
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "F",
+      "prefix": "F",
+      "position": {
+        "x": 7840,
+        "y": 4140
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "G",
+      "prefix": "G",
+      "position": {
+        "x": 7290,
+        "y": 4140
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "H",
+      "prefix": "H",
+      "position": {
+        "x": 6750,
+        "y": 4140
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "I",
+      "prefix": "I",
+      "position": {
+        "x": 5780,
+        "y": 4130
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "J",
+      "prefix": "J",
+      "position": {
+        "x": 5240,
+        "y": 4130
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "K",
+      "prefix": "K",
+      "position": {
+        "x": 4700,
+        "y": 4130
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "L",
+      "prefix": "L",
+      "position": {
+        "x": 4160,
+        "y": 4130
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "M",
+      "prefix": "M",
+      "position": {
+        "x": 3620,
+        "y": 4130
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "N",
+      "prefix": "N",
+      "position": {
+        "x": 8800,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "O",
+      "prefix": "O",
+      "position": {
+        "x": 8160,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "P",
+      "prefix": "P",
+      "position": {
+        "x": 7530,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "Q",
+      "prefix": "Q",
+      "position": {
+        "x": 6900,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "R",
+      "prefix": "R",
+      "position": {
+        "x": 6260,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "S",
+      "prefix": "S",
+      "position": {
+        "x": 5630,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "T",
+      "prefix": "T",
+      "position": {
+        "x": 5000,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "U",
+      "prefix": "U",
+      "position": {
+        "x": 4380,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "V",
+      "prefix": "V",
+      "position": {
+        "x": 3750,
+        "y": 1390
+      },
+      "size": {
+        "width": 280,
+        "height": 1980
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 2,
+        "startNumber": 1,
+        "endNumber": 44,
+        "startCorner": "bottom_right",
+        "numberingDirection": "serpentine"
+      }
+    },
+    {
+      "id": "W1",
+      "prefix": "W",
+      "position": {
+        "x": 9070,
+        "y": 700
+      },
+      "size": {
+        "width": 540,
+        "height": 140
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 1,
+        "endNumber": 6,
+        "startCorner": "top_right",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    },
+    {
+      "id": "W7",
+      "prefix": "W",
+      "position": {
+        "x": 7630,
+        "y": 700
+      },
+      "size": {
+        "width": 720,
+        "height": 140
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 7,
+        "endNumber": 14,
+        "startCorner": "top_right",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    },
+    {
+      "id": "W15",
+      "prefix": "W",
+      "position": {
+        "x": 6630,
+        "y": 700
+      },
+      "size": {
+        "width": 900,
+        "height": 140
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 15,
+        "endNumber": 24,
+        "startCorner": "top_right",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    },
+    {
+      "id": "W25",
+      "prefix": "W",
+      "position": {
+        "x": 4930,
+        "y": 700
+      },
+      "size": {
+        "width": 900,
+        "height": 140
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 25,
+        "endNumber": 34,
+        "startCorner": "top_right",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    },
+    {
+      "id": "W35",
+      "prefix": "W",
+      "position": {
+        "x": 4070,
+        "y": 700
+      },
+      "size": {
+        "width": 720,
+        "height": 140
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 35,
+        "endNumber": 42,
+        "startCorner": "top_right",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    }
+  ],
+  "specialZones": [
+    {
+      "id": "company1",
+      "label": "企業",
+      "points": [
+        {
+          "x": 3250,
+          "y": 910
+        },
+        {
+          "x": 3480,
+          "y": 910
+        },
+        {
+          "x": 3480,
+          "y": 1510
+        },
+        {
+          "x": 3250,
+          "y": 1510
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company2",
+      "label": "企業",
+      "points": [
+        {
+          "x": 1890,
+          "y": 1750
+        },
+        {
+          "x": 2190,
+          "y": 1750
+        },
+        {
+          "x": 2190,
+          "y": 2050
+        },
+        {
+          "x": 1890,
+          "y": 2050
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company3",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2190,
+          "y": 1750
+        },
+        {
+          "x": 2490,
+          "y": 1750
+        },
+        {
+          "x": 2490,
+          "y": 2050
+        },
+        {
+          "x": 2190,
+          "y": 2050
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company4",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2490,
+          "y": 1750
+        },
+        {
+          "x": 3090,
+          "y": 1750
+        },
+        {
+          "x": 3090,
+          "y": 2050
+        },
+        {
+          "x": 2490,
+          "y": 2050
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company5",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2100,
+          "y": 2440
+        },
+        {
+          "x": 2700,
+          "y": 2440
+        },
+        {
+          "x": 2700,
+          "y": 2740
+        },
+        {
+          "x": 2100,
+          "y": 2740
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company6",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2100,
+          "y": 2740
+        },
+        {
+          "x": 2400,
+          "y": 2740
+        },
+        {
+          "x": 2400,
+          "y": 3040
+        },
+        {
+          "x": 2100,
+          "y": 3040
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company7",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2400,
+          "y": 2740
+        },
+        {
+          "x": 2700,
+          "y": 2740
+        },
+        {
+          "x": 2700,
+          "y": 3040
+        },
+        {
+          "x": 2400,
+          "y": 3040
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company8",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2700,
+          "y": 2440
+        },
+        {
+          "x": 3300,
+          "y": 2440
+        },
+        {
+          "x": 3300,
+          "y": 3040
+        },
+        {
+          "x": 2700,
+          "y": 3040
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company9",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2020,
+          "y": 3370
+        },
+        {
+          "x": 2880,
+          "y": 3370
+        },
+        {
+          "x": 2880,
+          "y": 3970
+        },
+        {
+          "x": 2020,
+          "y": 3970
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company10",
+      "label": "企業",
+      "points": [
+        {
+          "x": 200,
+          "y": 3870
+        },
+        {
+          "x": 500,
+          "y": 3870
+        },
+        {
+          "x": 500,
+          "y": 4170
+        },
+        {
+          "x": 200,
+          "y": 4170
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company11",
+      "label": "企業",
+      "points": [
+        {
+          "x": 200,
+          "y": 4170
+        },
+        {
+          "x": 500,
+          "y": 4170
+        },
+        {
+          "x": 500,
+          "y": 4470
+        },
+        {
+          "x": 200,
+          "y": 4470
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company12",
+      "label": "企業",
+      "points": [
+        {
+          "x": 200,
+          "y": 4470
+        },
+        {
+          "x": 500,
+          "y": 4470
+        },
+        {
+          "x": 500,
+          "y": 4770
+        },
+        {
+          "x": 200,
+          "y": 4770
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company13",
+      "label": "企業",
+      "points": [
+        {
+          "x": 200,
+          "y": 4770
+        },
+        {
+          "x": 500,
+          "y": 4770
+        },
+        {
+          "x": 500,
+          "y": 5070
+        },
+        {
+          "x": 200,
+          "y": 5070
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company14",
+      "label": "企業",
+      "points": [
+        {
+          "x": 200,
+          "y": 5070
+        },
+        {
+          "x": 500,
+          "y": 5070
+        },
+        {
+          "x": 500,
+          "y": 5370
+        },
+        {
+          "x": 200,
+          "y": 5370
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company15",
+      "label": "企業",
+      "points": [
+        {
+          "x": 200,
+          "y": 5370
+        },
+        {
+          "x": 500,
+          "y": 5370
+        },
+        {
+          "x": 500,
+          "y": 5670
+        },
+        {
+          "x": 200,
+          "y": 5670
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company16",
+      "label": "企業",
+      "points": [
+        {
+          "x": 200,
+          "y": 5670
+        },
+        {
+          "x": 500,
+          "y": 5670
+        },
+        {
+          "x": 500,
+          "y": 5970
+        },
+        {
+          "x": 200,
+          "y": 5970
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company17",
+      "label": "企業",
+      "points": [
+        {
+          "x": 200,
+          "y": 5970
+        },
+        {
+          "x": 500,
+          "y": 5970
+        },
+        {
+          "x": 500,
+          "y": 6270
+        },
+        {
+          "x": 200,
+          "y": 6270
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company18",
+      "label": "企業",
+      "points": [
+        {
+          "x": 890,
+          "y": 3990
+        },
+        {
+          "x": 1190,
+          "y": 3990
+        },
+        {
+          "x": 1190,
+          "y": 4290
+        },
+        {
+          "x": 890,
+          "y": 4290
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company19",
+      "label": "企業",
+      "points": [
+        {
+          "x": 1190,
+          "y": 3990
+        },
+        {
+          "x": 1490,
+          "y": 3990
+        },
+        {
+          "x": 1490,
+          "y": 4290
+        },
+        {
+          "x": 1190,
+          "y": 4290
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company20",
+      "label": "企業",
+      "points": [
+        {
+          "x": 890,
+          "y": 4290
+        },
+        {
+          "x": 1490,
+          "y": 4290
+        },
+        {
+          "x": 1490,
+          "y": 4890
+        },
+        {
+          "x": 890,
+          "y": 4890
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company21",
+      "label": "企業",
+      "points": [
+        {
+          "x": 890,
+          "y": 5200
+        },
+        {
+          "x": 1490,
+          "y": 5200
+        },
+        {
+          "x": 1490,
+          "y": 5800
+        },
+        {
+          "x": 890,
+          "y": 5800
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company22",
+      "label": "企業",
+      "points": [
+        {
+          "x": 890,
+          "y": 5800
+        },
+        {
+          "x": 1490,
+          "y": 5800
+        },
+        {
+          "x": 1490,
+          "y": 6100
+        },
+        {
+          "x": 890,
+          "y": 6100
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company23",
+      "label": "企業",
+      "points": [
+        {
+          "x": 1800,
+          "y": 4290
+        },
+        {
+          "x": 2100,
+          "y": 4290
+        },
+        {
+          "x": 2100,
+          "y": 4590
+        },
+        {
+          "x": 1800,
+          "y": 4590
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company24",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2100,
+          "y": 4290
+        },
+        {
+          "x": 2400,
+          "y": 4290
+        },
+        {
+          "x": 2400,
+          "y": 4590
+        },
+        {
+          "x": 2100,
+          "y": 4590
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company25",
+      "label": "企業",
+      "points": [
+        {
+          "x": 1800,
+          "y": 4590
+        },
+        {
+          "x": 2400,
+          "y": 4590
+        },
+        {
+          "x": 2400,
+          "y": 4890
+        },
+        {
+          "x": 1800,
+          "y": 4890
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company26",
+      "label": "企業",
+      "points": [
+        {
+          "x": 1800,
+          "y": 5200
+        },
+        {
+          "x": 2400,
+          "y": 5200
+        },
+        {
+          "x": 2400,
+          "y": 5500
+        },
+        {
+          "x": 1800,
+          "y": 5500
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company27",
+      "label": "企業",
+      "points": [
+        {
+          "x": 1800,
+          "y": 5500
+        },
+        {
+          "x": 2400,
+          "y": 5500
+        },
+        {
+          "x": 2400,
+          "y": 6100
+        },
+        {
+          "x": 1800,
+          "y": 6100
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company28",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2700,
+          "y": 4290
+        },
+        {
+          "x": 3300,
+          "y": 4290
+        },
+        {
+          "x": 3300,
+          "y": 4890
+        },
+        {
+          "x": 2700,
+          "y": 4890
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company44",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2700,
+          "y": 5200
+        },
+        {
+          "x": 3300,
+          "y": 5200
+        },
+        {
+          "x": 3300,
+          "y": 5800
+        },
+        {
+          "x": 3000,
+          "y": 5800
+        },
+        {
+          "x": 3000,
+          "y": 5500
+        },
+        {
+          "x": 2700,
+          "y": 5500
+        }
+      ],
+      "labelBox": {
+        "position": {
+          "x": 2700,
+          "y": 5200
+        },
+        "size": {
+          "width": 600,
+          "height": 300
+        }
+      },
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company29",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2700,
+          "y": 5500
+        },
+        {
+          "x": 3000,
+          "y": 5500
+        },
+        {
+          "x": 3000,
+          "y": 5800
+        },
+        {
+          "x": 2700,
+          "y": 5800
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company30",
+      "label": "企業",
+      "points": [
+        {
+          "x": 2700,
+          "y": 5800
+        },
+        {
+          "x": 3300,
+          "y": 5800
+        },
+        {
+          "x": 3300,
+          "y": 6100
+        },
+        {
+          "x": 2700,
+          "y": 6100
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company31",
+      "label": "企業",
+      "points": [
+        {
+          "x": 9630,
+          "y": 500
+        },
+        {
+          "x": 9930,
+          "y": 500
+        },
+        {
+          "x": 9930,
+          "y": 800
+        },
+        {
+          "x": 9630,
+          "y": 800
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company32",
+      "label": "企業",
+      "points": [
+        {
+          "x": 9930,
+          "y": 500
+        },
+        {
+          "x": 10230,
+          "y": 500
+        },
+        {
+          "x": 10230,
+          "y": 800
+        },
+        {
+          "x": 9930,
+          "y": 800
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company33",
+      "label": "企業",
+      "points": [
+        {
+          "x": 10230,
+          "y": 500
+        },
+        {
+          "x": 10530,
+          "y": 500
+        },
+        {
+          "x": 10530,
+          "y": 800
+        },
+        {
+          "x": 10230,
+          "y": 800
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company34",
+      "label": "企業",
+      "points": [
+        {
+          "x": 9420,
+          "y": 1220
+        },
+        {
+          "x": 10020,
+          "y": 1220
+        },
+        {
+          "x": 10020,
+          "y": 1820
+        },
+        {
+          "x": 9420,
+          "y": 1820
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company35",
+      "label": "企業",
+      "points": [
+        {
+          "x": 9420,
+          "y": 1820
+        },
+        {
+          "x": 9720,
+          "y": 1820
+        },
+        {
+          "x": 9720,
+          "y": 2720
+        },
+        {
+          "x": 9420,
+          "y": 2720
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company36",
+      "label": "企業",
+      "points": [
+        {
+          "x": 9720,
+          "y": 1820
+        },
+        {
+          "x": 10020,
+          "y": 1820
+        },
+        {
+          "x": 10020,
+          "y": 2720
+        },
+        {
+          "x": 9720,
+          "y": 2720
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company37",
+      "label": "企業",
+      "points": [
+        {
+          "x": 9420,
+          "y": 2720
+        },
+        {
+          "x": 9720,
+          "y": 2720
+        },
+        {
+          "x": 9720,
+          "y": 3320
+        },
+        {
+          "x": 9420,
+          "y": 3320
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company38",
+      "label": "企業",
+      "points": [
+        {
+          "x": 9720,
+          "y": 2720
+        },
+        {
+          "x": 10020,
+          "y": 2720
+        },
+        {
+          "x": 10020,
+          "y": 3320
+        },
+        {
+          "x": 9720,
+          "y": 3320
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company39",
+      "label": "企業",
+      "points": [
+        {
+          "x": 10450,
+          "y": 1220
+        },
+        {
+          "x": 10750,
+          "y": 1220
+        },
+        {
+          "x": 10750,
+          "y": 1820
+        },
+        {
+          "x": 10450,
+          "y": 1820
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company40",
+      "label": "企業",
+      "points": [
+        {
+          "x": 10450,
+          "y": 1820
+        },
+        {
+          "x": 10750,
+          "y": 1820
+        },
+        {
+          "x": 10750,
+          "y": 2120
+        },
+        {
+          "x": 10450,
+          "y": 2120
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company41",
+      "label": "企業",
+      "points": [
+        {
+          "x": 10450,
+          "y": 2120
+        },
+        {
+          "x": 10750,
+          "y": 2120
+        },
+        {
+          "x": 10750,
+          "y": 2420
+        },
+        {
+          "x": 10450,
+          "y": 2420
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company42",
+      "label": "企業",
+      "points": [
+        {
+          "x": 10450,
+          "y": 2420
+        },
+        {
+          "x": 10750,
+          "y": 2420
+        },
+        {
+          "x": 10750,
+          "y": 2720
+        },
+        {
+          "x": 10450,
+          "y": 2720
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    },
+    {
+      "id": "company43",
+      "label": "企業",
+      "points": [
+        {
+          "x": 10450,
+          "y": 2720
+        },
+        {
+          "x": 10750,
+          "y": 2720
+        },
+        {
+          "x": 10750,
+          "y": 3320
+        },
+        {
+          "x": 10450,
+          "y": 3320
+        }
+      ],
+      "backgroundColor": "#fdf2e9",
+      "textColor": "#a04000",
+      "textAlign": "CENTER",
+      "verticalAlign": "MIDDLE"
+    }
+  ]
+}

@@ -44,7 +44,10 @@ import { MapViewer } from '@circlemap/react-viewer';
 | `venue` | 場地資訊：尺寸、外框多邊形、障礙物（柱子） |
 | `facilities` | 設施：入口、出口、HQ、售票處、舞台… |
 | `boothBlocks` | 攤位排：定義位置、方向、編號規則 |
-| `specialZones` | 特殊區域：廠商贊助區等多邊形標示 |
+| `specialZones` | 特殊區域：廠商贊助區等多邊形標示。L 形區域可以用 `labelBox` 指定文字位置 |
+| `floor` | 選填。場地有好幾層時，每層一份 `MapData` |
+
+`venue` 另外有選填的 `walls`（內牆、看台等多邊形）與 `doors`（外牆的門）；樓梯、電梯可以標 `closed`，表示這次活動不開放。
 
 ### BoothBlock 攤位排
 
@@ -67,6 +70,25 @@ import { MapViewer } from '@circlemap/react-viewer';
   skips: [22, 23]                       // 跳過的編號（通道空位）
 }
 ```
+
+選填欄位，用在排列比較特別的場地：
+
+| 欄位 | 說明 |
+|------|------|
+| `codes` | 直接指定每一攤的文字，用於 `特12-A` 這種編號。數量要和編號範圍相同 |
+| `axis` | 排列方向。預設沿長邊，短的一排才需要指定 |
+| `front` | 單排攤位的人站在哪一側。雙排固定朝外 |
+| `gaps` | 橫切過整排的走道：前面有幾攤、多寬。寬度算在 `size` 裡 |
+| `angle` | 斜排，以整排中心順時針旋轉的角度。`position` 與 `size` 填旋轉前的值 |
+
+`generateBoothsInBlock()` 的結果會帶 `front` 與 `angle`，`x`、`y` 是旋轉前的左上角，畫的時候以攤位中心旋轉。
+
+## 範例
+
+`examples/` 裡的檔案可以用編輯器的 Import JSON 打開：
+
+- `ff47-expo-dome.json`：花博公園爭艷館，依 FF47 平面圖
+- `cwt-ntu-sports-{1f,3f,4f}.json`：臺大綜合體育館，每層一份
 
 ## 開發
 

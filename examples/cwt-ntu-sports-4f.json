@@ -1,0 +1,2135 @@
+{
+  "floor": {
+    "id": "4f",
+    "label": "4F"
+  },
+  "venue": {
+    "id": "cwt-ntu-sports",
+    "name": "CWT 國立臺灣大學綜合體育館",
+    "size": {
+      "width": 7900,
+      "height": 10450
+    },
+    "outlinePoints": [
+      {
+        "x": 370,
+        "y": 160
+      },
+      {
+        "x": 7510,
+        "y": 160
+      },
+      {
+        "x": 7510,
+        "y": 3770
+      },
+      {
+        "x": 7640,
+        "y": 3780
+      },
+      {
+        "x": 7710,
+        "y": 3860
+      },
+      {
+        "x": 7750,
+        "y": 3990
+      },
+      {
+        "x": 7710,
+        "y": 4120
+      },
+      {
+        "x": 7640,
+        "y": 4200
+      },
+      {
+        "x": 7510,
+        "y": 4220
+      },
+      {
+        "x": 7510,
+        "y": 5610
+      },
+      {
+        "x": 7640,
+        "y": 5630
+      },
+      {
+        "x": 7710,
+        "y": 5710
+      },
+      {
+        "x": 7750,
+        "y": 5840
+      },
+      {
+        "x": 7710,
+        "y": 5980
+      },
+      {
+        "x": 7640,
+        "y": 6060
+      },
+      {
+        "x": 7510,
+        "y": 6080
+      },
+      {
+        "x": 7510,
+        "y": 10300
+      },
+      {
+        "x": 7160,
+        "y": 10120
+      },
+      {
+        "x": 6840,
+        "y": 9860
+      },
+      {
+        "x": 6560,
+        "y": 9630
+      },
+      {
+        "x": 6320,
+        "y": 9410
+      },
+      {
+        "x": 5940,
+        "y": 9610
+      },
+      {
+        "x": 5520,
+        "y": 9790
+      },
+      {
+        "x": 5070,
+        "y": 9920
+      },
+      {
+        "x": 4540,
+        "y": 10030
+      },
+      {
+        "x": 3950,
+        "y": 10070
+      },
+      {
+        "x": 3340,
+        "y": 10030
+      },
+      {
+        "x": 2810,
+        "y": 9920
+      },
+      {
+        "x": 2360,
+        "y": 9790
+      },
+      {
+        "x": 1940,
+        "y": 9610
+      },
+      {
+        "x": 1560,
+        "y": 9410
+      },
+      {
+        "x": 1320,
+        "y": 9630
+      },
+      {
+        "x": 1040,
+        "y": 9860
+      },
+      {
+        "x": 720,
+        "y": 10120
+      },
+      {
+        "x": 370,
+        "y": 10300
+      },
+      {
+        "x": 370,
+        "y": 6080
+      },
+      {
+        "x": 250,
+        "y": 6060
+      },
+      {
+        "x": 180,
+        "y": 5980
+      },
+      {
+        "x": 140,
+        "y": 5840
+      },
+      {
+        "x": 180,
+        "y": 5710
+      },
+      {
+        "x": 250,
+        "y": 5630
+      },
+      {
+        "x": 370,
+        "y": 5610
+      },
+      {
+        "x": 370,
+        "y": 4220
+      },
+      {
+        "x": 250,
+        "y": 4200
+      },
+      {
+        "x": 180,
+        "y": 4120
+      },
+      {
+        "x": 140,
+        "y": 3990
+      },
+      {
+        "x": 180,
+        "y": 3860
+      },
+      {
+        "x": 250,
+        "y": 3780
+      },
+      {
+        "x": 370,
+        "y": 3770
+      }
+    ],
+    "walls": [
+      [
+        {
+          "x": 1630,
+          "y": 2020
+        },
+        {
+          "x": 6270,
+          "y": 2020
+        },
+        {
+          "x": 6270,
+          "y": 2040
+        },
+        {
+          "x": 1630,
+          "y": 2040
+        }
+      ],
+      [
+        {
+          "x": 1630,
+          "y": 7800
+        },
+        {
+          "x": 6270,
+          "y": 7800
+        },
+        {
+          "x": 6270,
+          "y": 7820
+        },
+        {
+          "x": 1630,
+          "y": 7820
+        }
+      ],
+      [
+        {
+          "x": 1630,
+          "y": 2040
+        },
+        {
+          "x": 1650,
+          "y": 2040
+        },
+        {
+          "x": 1650,
+          "y": 7800
+        },
+        {
+          "x": 1630,
+          "y": 7800
+        }
+      ],
+      [
+        {
+          "x": 6250,
+          "y": 2040
+        },
+        {
+          "x": 6270,
+          "y": 2040
+        },
+        {
+          "x": 6270,
+          "y": 7800
+        },
+        {
+          "x": 6250,
+          "y": 7800
+        }
+      ],
+      [
+        {
+          "x": 1030,
+          "y": 160
+        },
+        {
+          "x": 1620,
+          "y": 160
+        },
+        {
+          "x": 1620,
+          "y": 440
+        },
+        {
+          "x": 1090,
+          "y": 990
+        },
+        {
+          "x": 1090,
+          "y": 1200
+        },
+        {
+          "x": 700,
+          "y": 1200
+        },
+        {
+          "x": 700,
+          "y": 1170
+        },
+        {
+          "x": 1030,
+          "y": 1170
+        }
+      ],
+      [
+        {
+          "x": 6290,
+          "y": 160
+        },
+        {
+          "x": 6870,
+          "y": 160
+        },
+        {
+          "x": 6870,
+          "y": 1170
+        },
+        {
+          "x": 7120,
+          "y": 1170
+        },
+        {
+          "x": 7120,
+          "y": 1310
+        },
+        {
+          "x": 6810,
+          "y": 1310
+        },
+        {
+          "x": 6810,
+          "y": 990
+        },
+        {
+          "x": 6290,
+          "y": 430
+        }
+      ],
+      [
+        {
+          "x": 2380,
+          "y": 160
+        },
+        {
+          "x": 5500,
+          "y": 160
+        },
+        {
+          "x": 5500,
+          "y": 490
+        },
+        {
+          "x": 5400,
+          "y": 530
+        },
+        {
+          "x": 2480,
+          "y": 530
+        },
+        {
+          "x": 2380,
+          "y": 490
+        }
+      ],
+      [
+        {
+          "x": 2580,
+          "y": 710
+        },
+        {
+          "x": 1850,
+          "y": 710
+        },
+        {
+          "x": 1480,
+          "y": 960
+        },
+        {
+          "x": 1480,
+          "y": 1090
+        },
+        {
+          "x": 1500,
+          "y": 1090
+        },
+        {
+          "x": 1500,
+          "y": 970
+        },
+        {
+          "x": 1860,
+          "y": 730
+        },
+        {
+          "x": 2580,
+          "y": 730
+        }
+      ],
+      [
+        {
+          "x": 2920,
+          "y": 710
+        },
+        {
+          "x": 4970,
+          "y": 710
+        },
+        {
+          "x": 4970,
+          "y": 730
+        },
+        {
+          "x": 2920,
+          "y": 730
+        }
+      ],
+      [
+        {
+          "x": 5310,
+          "y": 710
+        },
+        {
+          "x": 6030,
+          "y": 710
+        },
+        {
+          "x": 6300,
+          "y": 960
+        },
+        {
+          "x": 6300,
+          "y": 1090
+        },
+        {
+          "x": 6280,
+          "y": 1090
+        },
+        {
+          "x": 6280,
+          "y": 970
+        },
+        {
+          "x": 6030,
+          "y": 730
+        },
+        {
+          "x": 5310,
+          "y": 730
+        }
+      ],
+      [
+        {
+          "x": 3940,
+          "y": 730
+        },
+        {
+          "x": 3960,
+          "y": 730
+        },
+        {
+          "x": 3960,
+          "y": 1090
+        },
+        {
+          "x": 3940,
+          "y": 1090
+        }
+      ],
+      [
+        {
+          "x": 1530,
+          "y": 1090
+        },
+        {
+          "x": 6360,
+          "y": 1090
+        },
+        {
+          "x": 6360,
+          "y": 1310
+        },
+        {
+          "x": 6450,
+          "y": 1400
+        },
+        {
+          "x": 6140,
+          "y": 1730
+        },
+        {
+          "x": 5850,
+          "y": 1730
+        },
+        {
+          "x": 5850,
+          "y": 1590
+        },
+        {
+          "x": 6030,
+          "y": 1590
+        },
+        {
+          "x": 6030,
+          "y": 1570
+        },
+        {
+          "x": 5420,
+          "y": 1420
+        },
+        {
+          "x": 2460,
+          "y": 1420
+        },
+        {
+          "x": 1860,
+          "y": 1570
+        },
+        {
+          "x": 1860,
+          "y": 1590
+        },
+        {
+          "x": 2050,
+          "y": 1590
+        },
+        {
+          "x": 2050,
+          "y": 1730
+        },
+        {
+          "x": 1750,
+          "y": 1730
+        },
+        {
+          "x": 1430,
+          "y": 1400
+        },
+        {
+          "x": 1530,
+          "y": 1310
+        }
+      ],
+      [
+        {
+          "x": 370,
+          "y": 1930
+        },
+        {
+          "x": 1150,
+          "y": 1930
+        },
+        {
+          "x": 1350,
+          "y": 2150
+        },
+        {
+          "x": 1350,
+          "y": 2230
+        },
+        {
+          "x": 1190,
+          "y": 2230
+        },
+        {
+          "x": 1100,
+          "y": 2870
+        },
+        {
+          "x": 1190,
+          "y": 2880
+        },
+        {
+          "x": 1190,
+          "y": 3810
+        },
+        {
+          "x": 370,
+          "y": 3810
+        }
+      ],
+      [
+        {
+          "x": 430,
+          "y": 3990
+        },
+        {
+          "x": 1190,
+          "y": 3990
+        },
+        {
+          "x": 1190,
+          "y": 4010
+        },
+        {
+          "x": 430,
+          "y": 4010
+        }
+      ],
+      [
+        {
+          "x": 370,
+          "y": 4160
+        },
+        {
+          "x": 550,
+          "y": 4160
+        },
+        {
+          "x": 550,
+          "y": 4190
+        },
+        {
+          "x": 1360,
+          "y": 4190
+        },
+        {
+          "x": 1360,
+          "y": 4210
+        },
+        {
+          "x": 1090,
+          "y": 4210
+        },
+        {
+          "x": 1060,
+          "y": 4680
+        },
+        {
+          "x": 1040,
+          "y": 5000
+        },
+        {
+          "x": 1000,
+          "y": 5620
+        },
+        {
+          "x": 1360,
+          "y": 5620
+        },
+        {
+          "x": 1360,
+          "y": 5650
+        },
+        {
+          "x": 550,
+          "y": 5650
+        },
+        {
+          "x": 550,
+          "y": 5680
+        },
+        {
+          "x": 370,
+          "y": 5680
+        }
+      ],
+      [
+        {
+          "x": 440,
+          "y": 5830
+        },
+        {
+          "x": 1200,
+          "y": 5830
+        },
+        {
+          "x": 1200,
+          "y": 5860
+        },
+        {
+          "x": 440,
+          "y": 5860
+        }
+      ],
+      [
+        {
+          "x": 370,
+          "y": 6010
+        },
+        {
+          "x": 960,
+          "y": 6010
+        },
+        {
+          "x": 1200,
+          "y": 7620
+        },
+        {
+          "x": 1360,
+          "y": 7620
+        },
+        {
+          "x": 1360,
+          "y": 7710
+        },
+        {
+          "x": 1040,
+          "y": 8020
+        },
+        {
+          "x": 430,
+          "y": 8030
+        },
+        {
+          "x": 430,
+          "y": 8410
+        },
+        {
+          "x": 370,
+          "y": 8410
+        }
+      ],
+      [
+        {
+          "x": 7510,
+          "y": 1930
+        },
+        {
+          "x": 6750,
+          "y": 1930
+        },
+        {
+          "x": 6530,
+          "y": 2150
+        },
+        {
+          "x": 6530,
+          "y": 2320
+        },
+        {
+          "x": 6660,
+          "y": 2320
+        },
+        {
+          "x": 6660,
+          "y": 2230
+        },
+        {
+          "x": 6690,
+          "y": 2230
+        },
+        {
+          "x": 6780,
+          "y": 2860
+        },
+        {
+          "x": 6710,
+          "y": 2860
+        },
+        {
+          "x": 6710,
+          "y": 3060
+        },
+        {
+          "x": 6530,
+          "y": 3060
+        },
+        {
+          "x": 6530,
+          "y": 3110
+        },
+        {
+          "x": 6710,
+          "y": 3110
+        },
+        {
+          "x": 6710,
+          "y": 3820
+        },
+        {
+          "x": 7510,
+          "y": 3820
+        }
+      ],
+      [
+        {
+          "x": 6710,
+          "y": 4000
+        },
+        {
+          "x": 7470,
+          "y": 4000
+        },
+        {
+          "x": 7470,
+          "y": 4020
+        },
+        {
+          "x": 6710,
+          "y": 4020
+        }
+      ],
+      [
+        {
+          "x": 7510,
+          "y": 4160
+        },
+        {
+          "x": 7330,
+          "y": 4160
+        },
+        {
+          "x": 7330,
+          "y": 4190
+        },
+        {
+          "x": 6530,
+          "y": 4190
+        },
+        {
+          "x": 6530,
+          "y": 4210
+        },
+        {
+          "x": 6800,
+          "y": 4210
+        },
+        {
+          "x": 6830,
+          "y": 4630
+        },
+        {
+          "x": 6860,
+          "y": 4980
+        },
+        {
+          "x": 6900,
+          "y": 5630
+        },
+        {
+          "x": 6530,
+          "y": 5630
+        },
+        {
+          "x": 6530,
+          "y": 5650
+        },
+        {
+          "x": 7330,
+          "y": 5650
+        },
+        {
+          "x": 7330,
+          "y": 5680
+        },
+        {
+          "x": 7510,
+          "y": 5680
+        }
+      ],
+      [
+        {
+          "x": 6710,
+          "y": 5830
+        },
+        {
+          "x": 7470,
+          "y": 5830
+        },
+        {
+          "x": 7470,
+          "y": 5860
+        },
+        {
+          "x": 6710,
+          "y": 5860
+        }
+      ],
+      [
+        {
+          "x": 7510,
+          "y": 6010
+        },
+        {
+          "x": 6710,
+          "y": 6010
+        },
+        {
+          "x": 6710,
+          "y": 6690
+        },
+        {
+          "x": 6530,
+          "y": 6690
+        },
+        {
+          "x": 6530,
+          "y": 6730
+        },
+        {
+          "x": 6710,
+          "y": 6730
+        },
+        {
+          "x": 6710,
+          "y": 6790
+        },
+        {
+          "x": 6830,
+          "y": 6790
+        },
+        {
+          "x": 6690,
+          "y": 7620
+        },
+        {
+          "x": 6660,
+          "y": 7620
+        },
+        {
+          "x": 6660,
+          "y": 7490
+        },
+        {
+          "x": 6530,
+          "y": 7490
+        },
+        {
+          "x": 6530,
+          "y": 7710
+        },
+        {
+          "x": 6860,
+          "y": 8030
+        },
+        {
+          "x": 7450,
+          "y": 8030
+        },
+        {
+          "x": 7450,
+          "y": 8500
+        },
+        {
+          "x": 7510,
+          "y": 8500
+        }
+      ],
+      [
+        {
+          "x": 370,
+          "y": 8490
+        },
+        {
+          "x": 770,
+          "y": 8490
+        },
+        {
+          "x": 770,
+          "y": 8650
+        },
+        {
+          "x": 370,
+          "y": 8650
+        }
+      ],
+      [
+        {
+          "x": 7110,
+          "y": 8500
+        },
+        {
+          "x": 7510,
+          "y": 8500
+        },
+        {
+          "x": 7510,
+          "y": 8650
+        },
+        {
+          "x": 7110,
+          "y": 8650
+        }
+      ],
+      [
+        {
+          "x": 1650,
+          "y": 8200
+        },
+        {
+          "x": 2030,
+          "y": 8200
+        },
+        {
+          "x": 2030,
+          "y": 8420
+        },
+        {
+          "x": 2340,
+          "y": 8420
+        },
+        {
+          "x": 2340,
+          "y": 8470
+        },
+        {
+          "x": 2290,
+          "y": 8470
+        },
+        {
+          "x": 2290,
+          "y": 8540
+        },
+        {
+          "x": 2150,
+          "y": 8540
+        },
+        {
+          "x": 2150,
+          "y": 9260
+        },
+        {
+          "x": 2570,
+          "y": 9260
+        },
+        {
+          "x": 2600,
+          "y": 9090
+        },
+        {
+          "x": 2660,
+          "y": 8910
+        },
+        {
+          "x": 2790,
+          "y": 8780
+        },
+        {
+          "x": 2900,
+          "y": 8690
+        },
+        {
+          "x": 2900,
+          "y": 8410
+        },
+        {
+          "x": 2810,
+          "y": 8290
+        },
+        {
+          "x": 2550,
+          "y": 8290
+        },
+        {
+          "x": 2550,
+          "y": 8470
+        },
+        {
+          "x": 2510,
+          "y": 8470
+        },
+        {
+          "x": 2510,
+          "y": 8210
+        },
+        {
+          "x": 5380,
+          "y": 8210
+        },
+        {
+          "x": 5380,
+          "y": 8290
+        },
+        {
+          "x": 5140,
+          "y": 8290
+        },
+        {
+          "x": 5010,
+          "y": 8400
+        },
+        {
+          "x": 5010,
+          "y": 8690
+        },
+        {
+          "x": 5140,
+          "y": 8800
+        },
+        {
+          "x": 5250,
+          "y": 8960
+        },
+        {
+          "x": 5310,
+          "y": 9140
+        },
+        {
+          "x": 5320,
+          "y": 9280
+        },
+        {
+          "x": 5770,
+          "y": 9280
+        },
+        {
+          "x": 5770,
+          "y": 8430
+        },
+        {
+          "x": 5570,
+          "y": 8430
+        },
+        {
+          "x": 5570,
+          "y": 8210
+        },
+        {
+          "x": 6270,
+          "y": 8210
+        },
+        {
+          "x": 6270,
+          "y": 9000
+        },
+        {
+          "x": 6870,
+          "y": 9000
+        },
+        {
+          "x": 6870,
+          "y": 9860
+        },
+        {
+          "x": 6560,
+          "y": 9630
+        },
+        {
+          "x": 6320,
+          "y": 9410
+        },
+        {
+          "x": 5940,
+          "y": 9610
+        },
+        {
+          "x": 5520,
+          "y": 9790
+        },
+        {
+          "x": 5070,
+          "y": 9920
+        },
+        {
+          "x": 4540,
+          "y": 10030
+        },
+        {
+          "x": 3950,
+          "y": 10070
+        },
+        {
+          "x": 3340,
+          "y": 10030
+        },
+        {
+          "x": 2810,
+          "y": 9920
+        },
+        {
+          "x": 2360,
+          "y": 9790
+        },
+        {
+          "x": 1940,
+          "y": 9610
+        },
+        {
+          "x": 1560,
+          "y": 9410
+        },
+        {
+          "x": 1320,
+          "y": 9630
+        },
+        {
+          "x": 1040,
+          "y": 9860
+        },
+        {
+          "x": 720,
+          "y": 10120
+        },
+        {
+          "x": 370,
+          "y": 10300
+        },
+        {
+          "x": 370,
+          "y": 9830
+        },
+        {
+          "x": 1050,
+          "y": 9830
+        },
+        {
+          "x": 1050,
+          "y": 8930
+        },
+        {
+          "x": 1650,
+          "y": 8930
+        }
+      ]
+    ],
+    "obstacles": []
+  },
+  "facilities": [
+    {
+      "id": "void",
+      "label": "挑空（下面是 3F 會場）",
+      "position": {
+        "x": 2810,
+        "y": 4410
+      },
+      "size": {
+        "width": 2290,
+        "height": 1010
+      },
+      "type": "OTHER"
+    },
+    {
+      "id": "stairs-nw",
+      "label": "安全梯\n禁止通行",
+      "position": {
+        "x": 400,
+        "y": 450
+      },
+      "size": {
+        "width": 620,
+        "height": 450
+      },
+      "closed": true,
+      "type": "STAIRS"
+    },
+    {
+      "id": "stairs-ne",
+      "label": "安全梯\n禁止通行",
+      "position": {
+        "x": 6880,
+        "y": 470
+      },
+      "size": {
+        "width": 610,
+        "height": 320
+      },
+      "closed": true,
+      "type": "STAIRS"
+    },
+    {
+      "id": "stairs-sw",
+      "label": "安全梯\n禁止通行",
+      "position": {
+        "x": 400,
+        "y": 9200
+      },
+      "size": {
+        "width": 640,
+        "height": 270
+      },
+      "closed": true,
+      "type": "STAIRS"
+    },
+    {
+      "id": "stairs-se",
+      "label": "安全梯\n禁止通行",
+      "position": {
+        "x": 6890,
+        "y": 9070
+      },
+      "size": {
+        "width": 600,
+        "height": 250
+      },
+      "closed": true,
+      "type": "STAIRS"
+    },
+    {
+      "id": "stairs-s-w",
+      "label": "往 3F",
+      "position": {
+        "x": 420,
+        "y": 3830
+      },
+      "size": {
+        "width": 740,
+        "height": 140
+      },
+      "type": "STAIRS"
+    },
+    {
+      "id": "stairs-s-e",
+      "label": "往 3F",
+      "position": {
+        "x": 420,
+        "y": 5870
+      },
+      "size": {
+        "width": 740,
+        "height": 140
+      },
+      "type": "STAIRS"
+    },
+    {
+      "id": "stairs-n-w",
+      "label": "往 3F",
+      "position": {
+        "x": 6740,
+        "y": 3830
+      },
+      "size": {
+        "width": 730,
+        "height": 160
+      },
+      "type": "STAIRS"
+    },
+    {
+      "id": "stairs-n-e",
+      "label": "往 3F",
+      "position": {
+        "x": 6740,
+        "y": 5870
+      },
+      "size": {
+        "width": 730,
+        "height": 140
+      },
+      "type": "STAIRS"
+    },
+    {
+      "id": "elevator",
+      "label": "電梯\n禁止通行",
+      "position": {
+        "x": 1070,
+        "y": 8470
+      },
+      "size": {
+        "width": 560,
+        "height": 450
+      },
+      "closed": true,
+      "type": "ELEVATOR"
+    },
+    {
+      "id": "freight",
+      "label": "貨梯",
+      "position": {
+        "x": 6290,
+        "y": 8520
+      },
+      "size": {
+        "width": 570,
+        "height": 470
+      },
+      "type": "ELEVATOR"
+    },
+    {
+      "id": "tiers-west",
+      "label": "階梯座位",
+      "position": {
+        "x": 2500,
+        "y": 1430
+      },
+      "size": {
+        "width": 2890,
+        "height": 260
+      },
+      "type": "OTHER"
+    },
+    {
+      "id": "tiers-south",
+      "label": "階梯座位",
+      "position": {
+        "x": 1110,
+        "y": 4220
+      },
+      "size": {
+        "width": 240,
+        "height": 1390
+      },
+      "type": "OTHER"
+    },
+    {
+      "id": "tiers-north",
+      "label": "階梯座位",
+      "position": {
+        "x": 6550,
+        "y": 4220
+      },
+      "size": {
+        "width": 240,
+        "height": 1400
+      },
+      "type": "OTHER"
+    },
+    {
+      "id": "wc-w1",
+      "label": "男廁",
+      "position": {
+        "x": 1870,
+        "y": 740
+      },
+      "size": {
+        "width": 700,
+        "height": 330
+      },
+      "type": "RESTROOM"
+    },
+    {
+      "id": "wc-w2",
+      "label": "女廁",
+      "position": {
+        "x": 2930,
+        "y": 740
+      },
+      "size": {
+        "width": 990,
+        "height": 330
+      },
+      "type": "RESTROOM"
+    },
+    {
+      "id": "wc-w3",
+      "label": "男廁",
+      "position": {
+        "x": 3970,
+        "y": 740
+      },
+      "size": {
+        "width": 990,
+        "height": 330
+      },
+      "type": "RESTROOM"
+    },
+    {
+      "id": "wc-w4",
+      "label": "女廁",
+      "position": {
+        "x": 5320,
+        "y": 740
+      },
+      "size": {
+        "width": 700,
+        "height": 330
+      },
+      "type": "RESTROOM"
+    },
+    {
+      "id": "wc-e-s",
+      "label": "廁所",
+      "position": {
+        "x": 2160,
+        "y": 8550
+      },
+      "size": {
+        "width": 410,
+        "height": 700
+      },
+      "type": "RESTROOM"
+    },
+    {
+      "id": "wc-e-n",
+      "label": "廁所",
+      "position": {
+        "x": 5340,
+        "y": 8450
+      },
+      "size": {
+        "width": 420,
+        "height": 820
+      },
+      "type": "RESTROOM"
+    }
+  ],
+  "boothBlocks": [
+    {
+      "id": "特10",
+      "prefix": "特",
+      "position": {
+        "x": 1330,
+        "y": 7900
+      },
+      "size": {
+        "width": 340,
+        "height": 140
+      },
+      "angle": 39,
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 10,
+        "endNumber": 10,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "UP"
+    },
+    {
+      "id": "特11",
+      "prefix": "特",
+      "position": {
+        "x": 1240,
+        "y": 7290
+      },
+      "size": {
+        "width": 120,
+        "height": 320
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 11,
+        "endNumber": 11,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "RIGHT"
+    },
+    {
+      "id": "特12",
+      "prefix": "特",
+      "position": {
+        "x": 1240,
+        "y": 6800
+      },
+      "size": {
+        "width": 120,
+        "height": 450
+      },
+      "codes": [
+        "特12-B",
+        "特12-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 12,
+        "endNumber": 13,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "RIGHT"
+    },
+    {
+      "id": "特13",
+      "prefix": "特",
+      "position": {
+        "x": 1240,
+        "y": 6330
+      },
+      "size": {
+        "width": 120,
+        "height": 440
+      },
+      "codes": [
+        "特13-B",
+        "特13-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 13,
+        "endNumber": 14,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "RIGHT"
+    },
+    {
+      "id": "特14",
+      "prefix": "特",
+      "position": {
+        "x": 1240,
+        "y": 5970
+      },
+      "size": {
+        "width": 120,
+        "height": 320
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 14,
+        "endNumber": 14,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "RIGHT"
+    },
+    {
+      "id": "特15",
+      "prefix": "特",
+      "position": {
+        "x": 1240,
+        "y": 3630
+      },
+      "size": {
+        "width": 120,
+        "height": 330
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 15,
+        "endNumber": 15,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "RIGHT"
+    },
+    {
+      "id": "特16",
+      "prefix": "特",
+      "position": {
+        "x": 1240,
+        "y": 3140
+      },
+      "size": {
+        "width": 120,
+        "height": 440
+      },
+      "codes": [
+        "特16-B",
+        "特16-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 16,
+        "endNumber": 17,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "RIGHT"
+    },
+    {
+      "id": "特17",
+      "prefix": "特",
+      "position": {
+        "x": 1240,
+        "y": 2750
+      },
+      "size": {
+        "width": 120,
+        "height": 310
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 17,
+        "endNumber": 17,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "RIGHT"
+    },
+    {
+      "id": "特18",
+      "prefix": "特",
+      "position": {
+        "x": 1240,
+        "y": 2240
+      },
+      "size": {
+        "width": 120,
+        "height": 450
+      },
+      "codes": [
+        "特18-B",
+        "特18-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 18,
+        "endNumber": 19,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "RIGHT"
+    },
+    {
+      "id": "特19",
+      "prefix": "特",
+      "position": {
+        "x": 1300,
+        "y": 1780
+      },
+      "size": {
+        "width": 340,
+        "height": 140
+      },
+      "angle": -45,
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 19,
+        "endNumber": 19,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    },
+    {
+      "id": "特20",
+      "prefix": "特",
+      "position": {
+        "x": 2120,
+        "y": 1720
+      },
+      "size": {
+        "width": 340,
+        "height": 140
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 20,
+        "endNumber": 20,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    },
+    {
+      "id": "特21",
+      "prefix": "特",
+      "position": {
+        "x": 5460,
+        "y": 1720
+      },
+      "size": {
+        "width": 340,
+        "height": 140
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 21,
+        "endNumber": 21,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    },
+    {
+      "id": "特22",
+      "prefix": "特",
+      "position": {
+        "x": 6210,
+        "y": 1760
+      },
+      "size": {
+        "width": 340,
+        "height": 140
+      },
+      "angle": 45,
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 22,
+        "endNumber": 22,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "DOWN"
+    },
+    {
+      "id": "特23",
+      "prefix": "特",
+      "position": {
+        "x": 6550,
+        "y": 2330
+      },
+      "size": {
+        "width": 120,
+        "height": 310
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 23,
+        "endNumber": 23,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "特24",
+      "prefix": "特",
+      "position": {
+        "x": 6550,
+        "y": 2660
+      },
+      "size": {
+        "width": 120,
+        "height": 380
+      },
+      "codes": [
+        "特24-A",
+        "特24-B"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 24,
+        "endNumber": 25,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "特25",
+      "prefix": "特",
+      "position": {
+        "x": 6550,
+        "y": 3120
+      },
+      "size": {
+        "width": 120,
+        "height": 280
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 25,
+        "endNumber": 25,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "特26",
+      "prefix": "特",
+      "position": {
+        "x": 6550,
+        "y": 3440
+      },
+      "size": {
+        "width": 120,
+        "height": 370
+      },
+      "codes": [
+        "特26-A",
+        "特26-B"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 26,
+        "endNumber": 27,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "特27",
+      "prefix": "特",
+      "position": {
+        "x": 6550,
+        "y": 5950
+      },
+      "size": {
+        "width": 120,
+        "height": 380
+      },
+      "codes": [
+        "特27-A",
+        "特27-B"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 27,
+        "endNumber": 28,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "特28",
+      "prefix": "特",
+      "position": {
+        "x": 6550,
+        "y": 6360
+      },
+      "size": {
+        "width": 120,
+        "height": 280
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 28,
+        "endNumber": 28,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "特29",
+      "prefix": "特",
+      "position": {
+        "x": 6550,
+        "y": 6740
+      },
+      "size": {
+        "width": 120,
+        "height": 420
+      },
+      "codes": [
+        "特29-A",
+        "特29-B"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 29,
+        "endNumber": 30,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "特30",
+      "prefix": "特",
+      "position": {
+        "x": 6550,
+        "y": 7190
+      },
+      "size": {
+        "width": 120,
+        "height": 280
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 30,
+        "endNumber": 30,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "LEFT"
+    },
+    {
+      "id": "特31",
+      "prefix": "特",
+      "position": {
+        "x": 6260,
+        "y": 7910
+      },
+      "size": {
+        "width": 340,
+        "height": 140
+      },
+      "angle": -44,
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 31,
+        "endNumber": 31,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "UP"
+    },
+    {
+      "id": "特32",
+      "prefix": "特",
+      "position": {
+        "x": 4740,
+        "y": 8050
+      },
+      "size": {
+        "width": 400,
+        "height": 120
+      },
+      "codes": [
+        "特32-B",
+        "特32-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 32,
+        "endNumber": 33,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "UP"
+    },
+    {
+      "id": "特33",
+      "prefix": "特",
+      "position": {
+        "x": 4320,
+        "y": 8050
+      },
+      "size": {
+        "width": 390,
+        "height": 120
+      },
+      "codes": [
+        "特33-B",
+        "特33-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 33,
+        "endNumber": 34,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "UP"
+    },
+    {
+      "id": "特34",
+      "prefix": "特",
+      "position": {
+        "x": 4040,
+        "y": 8050
+      },
+      "size": {
+        "width": 250,
+        "height": 120
+      },
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 34,
+        "endNumber": 34,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "UP"
+    },
+    {
+      "id": "特35",
+      "prefix": "特",
+      "position": {
+        "x": 3610,
+        "y": 8050
+      },
+      "size": {
+        "width": 400,
+        "height": 120
+      },
+      "codes": [
+        "特35-B",
+        "特35-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 35,
+        "endNumber": 36,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "UP"
+    },
+    {
+      "id": "特36",
+      "prefix": "特",
+      "position": {
+        "x": 3190,
+        "y": 8050
+      },
+      "size": {
+        "width": 400,
+        "height": 120
+      },
+      "codes": [
+        "特36-B",
+        "特36-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 36,
+        "endNumber": 37,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "UP"
+    },
+    {
+      "id": "特37",
+      "prefix": "特",
+      "position": {
+        "x": 2770,
+        "y": 8050
+      },
+      "size": {
+        "width": 390,
+        "height": 120
+      },
+      "codes": [
+        "特37-B",
+        "特37-A"
+      ],
+      "type": "standard_row",
+      "layoutConfig": {
+        "columns": 1,
+        "startNumber": 37,
+        "endNumber": 38,
+        "startCorner": "top_left",
+        "numberingDirection": "same_direction"
+      },
+      "front": "UP"
+    }
+  ],
+  "specialZones": []
+}
